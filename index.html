@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="has-background-black" lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -7,7 +7,8 @@
   <title>Dotify - Your.Music</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css" />
-  <script> document.addEventListener('DOMContentLoaded', () => {
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
 
       // Get all "navbar-burger" elements
       const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
@@ -32,6 +33,7 @@
 </head>
 
 <body>
+  <!-- START NAV -->
   <nav class="navbar has-background-black">
     <div class="navbar-brand">
       <a class="navbar-item" href="#">
@@ -42,7 +44,6 @@
         <span aria-hidden="true"></span>
         <span aria-hidden="true"></span>
       </span>
-
     </div>
     <div id="navbarMenu" class="navbar-menu">
       <div class="navbar-end has-background-black">
@@ -64,8 +65,12 @@
       </div>
     </div>
   </nav>
+  <!-- END NAV -->
 
-  <main class="columns">
+  <main class="columns is-multiline box has-background-grey-darker">
+    <div class="column is-12 has-text-centered has-text-white">
+      <p class="is-size-1">My Playlists</p>
+    </div>
     <div class="column is-4">
       <section class="card has-text-centered">
         <header class="card-header">
@@ -73,15 +78,13 @@
             Chill
           </p>
         </header>
-
         <div class="card-image">
           <figure class="image">
             <img src="https://images.unsplash.com/photo-1520809227329-2f94844a9635" alt="Image">
           </figure>
         </div>
-
         <article class="card-content">
-          <p class="content">
+          <p class="content is-size-4">
             A playlist to chill your mind
           </p>
         </article>
@@ -91,38 +94,65 @@
           <button class="card-footer-item button has-background-grey-lighter">Remove</button>
         </footer>
       </section>
-
     </div>
     <div class="column is-4">
-      <section>
-        <p>Content Here</p>
+      <section class="card has-text-centered">
+        <header class="card-header">
+          <p class="card-header-title is-size-4 is-centered">
+            Focus
+          </p>
+        </header>
+        <div class="card-image">
+          <figure class="image">
+            <img src="https://images.unsplash.com/photo-1453728013993-6d66e9c9123a" alt="Image">
+          </figure>
+        </div>
+        <article class="card-content">
+          <p class="content is-size-4">
+            A playlist to focus the mind
+          </p>
+        </article>
+        <footer class="card-footer">
+          <button class="card-footer-item button has-background-grey-lighter">Play</button>
+          <button class="card-footer-item button has-background-grey-lighter">Open</button>
+          <button class="card-footer-item button has-background-grey-lighter">Remove</button>
+        </footer>
       </section>
     </div>
     <div class="column is-4">
-      <section>
-        <p>Content Here</p>
+      <section class="card has-text-centered">
+        <header class="card-header">
+          <p class="card-header-title is-size-4 is-centered">
+            Let Off Steam
+          </p>
+        </header>
+        <div class="card-image">
+          <figure class="image">
+            <img src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff" alt="Image">
+          </figure>
+        </div>
+        <article class="card-content">
+          <p class="content is-size-4">
+            A playlist for one of those days
+          </p>
+        </article>
+        <footer class="card-footer">
+          <button class="card-footer-item button has-background-grey-lighter">Play</button>
+          <button class="card-footer-item button has-background-grey-lighter">Open</button>
+          <button class="card-footer-item button has-background-grey-lighter">Remove</button>
+        </footer>
       </section>
     </div>
   </main>
 
-
-  <footer class="footer has-background-white">
+  <footer class="footer has-background-black has-text-white">
     <div class="container">
-      <footer class="footer has-background-black has-text-white">
-        <div class="container">
-          <div class="content has-text-centered">
-            <p>
-              <img class="image is-16x16 is-inline" src="/images/logo-white.png" alt="dotify"> Dotify - Your.Music
-            </p>
-          </div>
-        </div>
-      </footer>
-
+      <div class="content has-text-centered">
+        <p>
+          <img class="image is-16x16 is-inline" src="/images/logo-white.png" alt="dotify"> Dotify - Your.Music
+        </p>
+      </div>
+    </div>
   </footer>
-
-  </div>
-  </footer>
-
 </body>
-
 </html>
