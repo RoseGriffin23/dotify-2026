@@ -1,31 +1,14 @@
 ---
 layout: layout.njk
-title: Let Off Steam Playlist
+title: Let off steam Playlist
+playlistTitle: Let off steam
+playlistImage: https://images.unsplash.com/photo-1520809227329-2f94844a9635
+playlistDescription: A playlist for one of those days
+playlistPath: /let-off-steam-playlist
 ---
-<div class="column is-4">
-  <section class="card has-text-centered">
-    <header class="card-header">
-      <p class="card-header-title is-size-4 is-centered">
-        Let Off Steam
-      </p>
-    </header>
-    <div class="card-image">
-      <figure class="image">
-        <img src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff" alt="Image">
-      </figure>
-    </div>
-    <article class="card-content">
-      <p class="content is-size-4">
-        A playlist for one of those days
-      </p>
-    </article>
-    <footer class="card-footer">
-      <button class="card-footer-item button has-background-grey-lighter">Play</button>
-      <button class="card-footer-item button has-background-grey-lighter">Open</button>
-      <button class="card-footer-item button has-background-grey-lighter">Remove</button>
-    </footer>
-  </section>
-</div>
+
+{% include "playlist-card-component.njk" %}
+
 <div class="column is-8">
   <table class="table is-fullwidth">
     <thead>
@@ -37,19 +20,19 @@ title: Let Off Steam Playlist
     </thead>
     <tbody>
       <tr>
-        <td>Set Guitars to Kill</td>
-        <td>And So I Watch You From Afar</td>
-        <td>5:29</td>
+        <td>Remurdered</td>
+        <td>Mogwai</td>
+        <td>6:26</td>
       </tr>
       <tr>
-        <td>The Grudge</td>
-        <td>Tool</td>
-        <td>8:35</td>
+        <td>Your Hand on Mine</td>
+        <td>Explosions in the Sky</td>
+        <td>8:17</td>
       </tr>
       <tr>
-        <td>The Wolf is Loose</td>
-        <td>Mastodon</td>
-        <td>3:34</td>
+        <td>Undertow</td>
+        <td>Lisa Hannigan</td>
+        <td>3:24</td>
       </tr>
     </tbody>
   </table>
